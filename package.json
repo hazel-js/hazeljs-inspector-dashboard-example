@@ -1,0 +1,39 @@
+{
+  "name": "hazeljs-inspector-dashboard-example",
+  "version": "0.1.0",
+  "description": "Example app demonstrating HazelJS Inspector — metadata explorer and DevTools dashboard",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/main.ts",
+    "lint": "eslint \"src/**/*.ts\"",
+    "lint:fix": "eslint \"src/**/*.ts\" --fix"
+  },
+  "dependencies": {
+    "@hazeljs/core": "file:../hazeljs/packages/core",
+    "@hazeljs/inspector": "file:../hazeljs/packages/inspector",
+    "@hazeljs/cron": "file:../hazeljs/packages/cron",
+    "@hazeljs/event-emitter": "file:../hazeljs/packages/event-emitter",
+    "@hazeljs/prompts": "file:../hazeljs/packages/prompts",
+    "@hazeljs/flow": "file:../hazeljs/packages/flow",
+    "@hazeljs/data": "file:../hazeljs/packages/data",
+    "@hazeljs/serverless": "file:../hazeljs/packages/serverless",
+    "@hazeljs/agent": "file:../hazeljs/packages/agent",
+    "@hazeljs/ai": "file:../hazeljs/packages/ai",
+    "@hazeljs/rag": "file:../hazeljs/packages/rag",
+    "@hazeljs/graphql": "file:../hazeljs/packages/graphql",
+    "@hazeljs/ml": "file:../hazeljs/packages/ml",
+    "@hazeljs/grpc": "file:../hazeljs/packages/grpc",
+    "@hazeljs/kafka": "file:../hazeljs/packages/kafka",
+    "@hazeljs/gateway": "file:../hazeljs/packages/gateway",
+    "@hazeljs/discovery": "file:../hazeljs/packages/discovery",
+    "@hazeljs/resilience": "file:../hazeljs/packages/resilience"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.50",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3"
+  },
+  "author": "Muhammad Arslan <muhammad.arslan@hazeljs.ai>",
+  "license": "Apache-2.0"
+}
